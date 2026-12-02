@@ -1,20 +1,21 @@
 # 1
-## Database perpustakaan
-![alt text](image.png)
+## Database kampus
+![alt text](image-7.png)
 ## Pembuatan .env
-![alt text](image-1.png)
+![alt text](image-8.png)
 
-## @@map("books")
+## @@map("students")
 ![alt text](image-2.png)
 
 ## Prisma Studio
-![alt text](image-3.png)
+![alt text](image-9.png)
 
 ## Uji Kriteria Selesai
-### Tambah data buku
-![alt text](image-4.png)
+### Tambah data mahasiswa
+![alt text](image-10.png)
 ### Data Ada di Prisma Studio
-![alt text](image-5.png)
-
+![alt text](image-12.png)
+### Uji Hapus data mahasiswa
+![alt text](image-11.png)
 ### P2025
-![alt text](image-6.png)
+![alt text](image-13.png)

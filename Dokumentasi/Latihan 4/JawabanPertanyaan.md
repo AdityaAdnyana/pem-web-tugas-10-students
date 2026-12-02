@@ -1,5 +1,5 @@
 # Pesan Error Yang Muncul Ketika Belum Memasang CORS di Backend
-Access to fetch at 'http://localhost:3001/books' from origin 'http://localhost:5173' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+Access to fetch at 'http://localhost:3001/students' from origin 'http://localhost:5173' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
 
 # DELETE dan Request OPTIONS di tab Network:
 ![alt text](DELETE.png)
